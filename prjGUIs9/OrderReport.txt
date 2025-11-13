@@ -1,0 +1,8 @@
+Restaurant meal order report: 
+-----------------------
+Meal: 	Pizza
+Number: 	15
+Price per: 	R30.0
+VAT: 	R67.5
+Total: 	R517.5
+
